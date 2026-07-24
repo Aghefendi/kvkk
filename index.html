@@ -57,7 +57,7 @@
 <div class="wrap">
   <div class="card">
     <div class="meta">
-      <span><b>Yürürlük / Effective:</b> 25 Haziran 2026 · June 25, 2026</span>
+      <span><b>Yürürlük / Effective:</b> 24 Temmuz 2026 · July 24, 2026</span>
       <span><b>Veri sorumlusu / Developer:</b> AgahEfendi Labs</span>
       <span><b>İletişim / Contact:</b> <a href="mailto:m.agahcicek@gmail.com">m.agahcicek@gmail.com</a></span>
     </div>
@@ -78,20 +78,27 @@
        kişisel veri göndermez. Ancak oyun üçüncü taraf hizmetleri kullanır/kullanabilir ve
        bu hizmetler cihazından bazı verileri toplayabilir:</p>
     <ul>
-      <li><b>Reklamlar (Google AdMob):</b> reklam kimliği (Advertising ID), cihaz
-          tipi/işletim sistemi, yaklaşık konum (IP'den) ve reklam etkileşimleri. Ödüllü
-          reklam izlersen AdMob bu veriyi reklam sunumu ve dolandırıcılık önleme için işler.</li>
+      <li><b>Reklamlar (Google AdMob):</b> IP adresi, reklam/cihaz tanımlayıcıları,
+          cihaz ve işletim sistemi bilgisi, uygulama etkileşimleri, reklam
+          görüntüleme/tıklama verileri ve tanılama verileri; reklam sunumu, ölçüm,
+          güvenlik ve dolandırıcılık önleme için Google tarafından işlenebilir.
+          Bütün istekler çocuklara yönelik, rıza yaşının altında, en fazla G içerik
+          derecesi ve kişiselleştirme kapalı olarak gönderilir.</li>
       <li><b>Satın almalar (Google Play Faturalandırma):</b> satın aldığın ürün ve işlem
           durumu. Ödeme bilgilerini <b>Google</b> işler; biz kart/ödeme bilgini görmeyiz.</li>
       <li><b>Temel oyun verisi:</b> ilerlemen (bölüm/yıldız/para) yalnızca
           <b>cihazında</b> (<code>save.json</code>) saklanır; bizim sunucumuza gönderilmez.</li>
+      <li><b>Günlük Sevkiyat:</b> günlük hedefler, alınan ödüller ve seri bilgisi
+          yalnızca cihazdaki aynı kayıt dosyasında tutulur.</li>
     </ul>
 
     <h3>İzinler</h3>
-    <p>Uygulama yalnızca <code>internet</code>, <code>access_network_state</code>
-       (reklam/çevrimiçi servisler için) ve <code>vibrate</code> (dokunsal geri bildirim)
-       izinlerini ister. Konum, kişiler, kamera, mikrofon, depolama gibi hassas izinler
-       <b>istenmez</b>.</p>
+    <p>Uygulama <code>internet</code>, <code>access_network_state</code>
+       (reklam/çevrimiçi servisler için), <code>vibrate</code> (dokunsal geri bildirim),
+       Google Mobile Ads tarafından eklenen <code>AD_ID</code> ve Privacy Sandbox
+       <code>ACCESS_ADSERVICES_AD_ID</code> izinlerini içerir. Bu son iki izin reklam
+       sunumu/ölçümü içindir; uygulama GPS veya hassas konum izni istemez. Kişiler,
+       kamera, mikrofon ve depolama gibi hassas izinler <b>istenmez</b>.</p>
 
     <h3>Üçüncü taraflar</h3>
     <ul>
@@ -99,9 +106,14 @@
       <li>Google Play Hizmetleri / Faturalandırma — <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
     </ul>
 
-    <h3>Çocuklar</h3>
-    <p>Oyun genel kitleye yöneliktir. 13 yaş altı kullanıcılardan bilerek kişisel veri
-       toplamayız.</p>
+    <h3>Çocuklar ve reklam tercihleri</h3>
+    <p>Oyun, 13 yaş altı çocukları da içeren aile kitlesine yöneliktir. AdMob
+       yapılandırması çocuklara yönelik kullanım, rıza yaşının altında kullanıcı ve G
+       içerik derecesi olarak kilitlidir; kişiselleştirilmiş reklamlar kapalıdır.
+       Gereken bölgelerde UMP gizlilik akışı reklam isteğinden önce tamamlanır.
+       Mevcut olduğunda <b>Ayarlar → Gizlilik seçenekleri</b> bu ekranı yeniden açar.
+       Reklam izlemek ana oyunu, günlük görevi veya normal ilerlemeyi başlatmak için
+       zorunlu değildir.</p>
 
     <h3>Haklarınız (KVKK m. 11)</h3>
     <p>İşlenen kişisel verilerin hakkında bilgi alma, düzeltme, silme ve işlemeye itiraz
@@ -123,19 +135,26 @@
     <p>You can play Koli Kulesi without an account. The game itself does not send personal
        data to our servers. It uses third-party services that may collect certain data:</p>
     <ul>
-      <li><b>Ads (Google AdMob):</b> advertising ID, device/OS info, approximate location
-          (from IP) and ad interactions — processed by AdMob to serve ads and prevent fraud
-          when you watch a rewarded ad.</li>
+      <li><b>Ads (Google AdMob):</b> IP address, advertising/device identifiers,
+          device and OS information, app interactions, ad views/clicks and diagnostics
+          may be processed by Google for ad delivery, measurement, security and fraud
+          prevention. Every request is configured as child-directed, under the age of
+          consent, G-rated and non-personalized.</li>
       <li><b>Purchases (Google Play Billing):</b> the product purchased and transaction
           status. Payment is processed by <b>Google</b>; we never see your card/payment details.</li>
       <li><b>Basic game data:</b> your progress (levels/stars/currency) is stored
           <b>only on your device</b> (<code>save.json</code>) and is not sent to our servers.</li>
+      <li><b>Daily Shipment:</b> daily goals, claimed rewards and streak are stored
+          only in the same local save file.</li>
     </ul>
 
     <h3>Permissions</h3>
-    <p>The app requests only <code>internet</code>, <code>access_network_state</code>
-       (ads/online services) and <code>vibrate</code> (haptic feedback). It does
-       <b>not</b> request location, contacts, camera, microphone or storage.</p>
+    <p>The app includes <code>internet</code>, <code>access_network_state</code>
+       (ads/online services), <code>vibrate</code> (haptic feedback), plus the
+       <code>AD_ID</code> and Privacy Sandbox <code>ACCESS_ADSERVICES_AD_ID</code>
+       permissions added by Google Mobile Ads. The latter two support ad delivery and
+       measurement; the app does not request GPS or precise location. It does
+       <b>not</b> request contacts, camera, microphone or storage.</p>
 
     <h3>Third parties</h3>
     <ul>
@@ -143,9 +162,13 @@
       <li>Google Play Services / Billing — <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
     </ul>
 
-    <h3>Children</h3>
-    <p>The game targets a general audience. We do not knowingly collect personal data from
-       children under 13.</p>
+    <h3>Children and ad choices</h3>
+    <p>The game targets a family audience that includes children under 13. Ad requests
+       are locked to child-directed treatment, under-age-of-consent handling, G-rated
+       content and disabled personalization. Where required, Google's UMP privacy flow
+       runs before any production ad request. When available,
+       <b>Settings → Privacy options</b> reopens that flow. Watching an ad is never
+       required to start the main game, a daily challenge or normal progression.</p>
 
     <h3>Your rights</h3>
     <p>You may request access, correction or deletion of your personal data, and object to
