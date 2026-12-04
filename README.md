@@ -10,4 +10,4 @@ Bu URL'i Play Console → **App content → Privacy policy** alanına gir.
 - `index.html` — yayınlanan sayfa (GitHub Pages)
 - `privacy-policy.md` — düz metin (markdown) sürüm
 
-İletişim / Contact: **m.agahcicek@gmail.com** · © 2026 AgahEfendi Labs
+İletişim / Contact: **info@hemenhesap.com** · © 2026 AgahEfendi Labs

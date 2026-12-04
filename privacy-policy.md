@@ -2,7 +2,7 @@
 
 **Yürürlük tarihi / Effective date:** 24 Temmuz 2026 / July 24, 2026
 **Veri sorumlusu / Developer:** AgahEfendi Labs
-**İletişim / Contact:** m.agahcicek@gmail.com
+**İletişim / Contact:** info@hemenhesap.com
 **Uygulama / App:** Koli Kulesi (`com.agahefendilabs.kolikulesi`)
 
 > Bu metin Play Console → App content → Privacy policy alanına girilen URL'de
@@ -54,7 +54,7 @@ normal ilerlemeyi başlatmak için zorunlu değildir.
 ### Haklarınız (KVKK m. 11)
 İşlenen kişisel verilerin hakkında bilgi alma, düzeltme, silme ve işlemeye itiraz
 etme haklarına sahipsin. Reklam kişiselleştirmesini cihaz ayarlarından (Reklam
-Kimliğini sıfırla/sil) kontrol edebilirsin. Her talep için: **m.agahcicek@gmail.com**.
+Kimliğini sıfırla/sil) kontrol edebilirsin. Her talep için: **info@hemenhesap.com**.
 
 ### Değişiklikler
 Bu politikayı güncellersek bu sayfada yeni yürürlük tarihiyle yayımlarız.
@@ -104,7 +104,7 @@ normal progression.
 ### Your rights
 You may request access, correction or deletion of your personal data, and object to
 processing. You can control ad personalization via your device settings (reset/delete
-Advertising ID). For any request: **m.agahcicek@gmail.com**.
+Advertising ID). For any request: **info@hemenhesap.com**.
 
 ### Changes
 If we update this policy, we will post the new version here with a new effective date.
